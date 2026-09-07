@@ -1,0 +1,4 @@
+CREATE TABLE kelas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama_kelas VARCHAR(20)
+);
